@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2c2c54">
+  <meta name="description" content="Ошибка 404: страница не найдена на Multi Cinema.">
+  <title>Ошибка 404 — Multi Cinema</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div class="page page--error">
+    <img class="page__decor page__decor--right" src="img/decor-right.svg" alt="Декоративная фиолетовая волна справа">
+
+    <header class="header container" id="top">
+      <a class="header__logo" href="index.html" aria-label="Multi Cinema — на главную">
+        <img class="header__logo-img" src="img/logo.png" alt="Multi Cinema">
+      </a>
+      <nav class="nav header__nav" id="main-nav" aria-label="Основное меню">
+        <a class="nav__link" href="index.html#popular">Фильмы</a>
+        <a class="nav__link" href="index.html#forum">Треды</a>
+        <a class="nav__link" href="index.html#news">Новости</a>
+      </nav>
+      <div class="header__tools">
+        <a class="header__icon" href="#" aria-label="Поиск"><img class="header__icon-img" src="img/icon-search.svg" alt="Иконка поиска"></a>
+        <a class="header__icon" href="account.html" aria-label="Мой аккаунт"><img class="header__icon-img" src="img/icon-user.svg" alt="Иконка личного кабинета"></a>
+        <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+          <span class="header__burger-line"></span><span class="header__burger-line"></span><span class="header__burger-line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="error-page container">
+      <p class="error-page__code">404</p>
+      <h1 class="error-page__title">Страница не найдена</h1>
+      <p class="error-page__text">Такой страницы на Multi Cinema нет. Вернитесь на главную, чтобы выбрать фильм или почитать новости.</p>
+      <a class="button button--hero error-page__button" href="index.html">Вернуться на главную</a>
+    </main>
+
+    <footer class="footer container">
+      <a class="footer__logo" href="index.html" aria-label="Multi Cinema — на главную">
+        <img class="footer__logo-img" src="img/logo.png" alt="Multi Cinema" loading="lazy">
+      </a>
+      <nav class="nav footer__nav" aria-label="Меню в подвале">
+        <a class="nav__link" href="index.html#popular">Фильмы</a>
+        <a class="nav__link" href="index.html#forum">Треды</a>
+        <a class="nav__link" href="index.html#news">Новости</a>
+      </nav>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

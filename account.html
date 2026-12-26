@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2c2c54">
+  <meta name="description" content="Профиль пользователя Multi Cinema: любимые фильмы, список «Просмотреть позже», оценки и треды.">
+  <title>Аккаунт — Multi Cinema</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header container" id="top">
+      <a class="header__logo" href="index.html" aria-label="Multi Cinema — на главную">
+        <img class="header__logo-img" src="img/logo.png" alt="Multi Cinema">
+      </a>
+      <nav class="nav header__nav" id="main-nav" aria-label="Основное меню">
+        <a class="nav__link" href="index.html#popular">Фильмы</a>
+        <a class="nav__link" href="index.html#forum">Треды</a>
+        <a class="nav__link" href="index.html#news">Новости</a>
+      </nav>
+      <div class="header__tools">
+        <a class="header__icon" href="#" aria-label="Поиск"><img class="header__icon-img" src="img/icon-search.svg" alt="Иконка поиска"></a>
+        <a class="header__icon" href="index.html" aria-label="На главную"><img class="header__icon-img" src="img/icon-home.svg" alt="Иконка перехода на главную страницу"></a>
+        <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+          <span class="header__burger-line"></span><span class="header__burger-line"></span><span class="header__burger-line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="account-page container">
+      <div class="account-page__main">
+        <h1 class="page-title">Информация о пользователе</h1>
+
+        <section class="profile">
+          <img class="profile__avatar" src="img/avatar-profile.png" alt="Аватар Cool Man">
+          <div class="profile__info">
+            <h2 class="profile__name">Cool Man</h2>
+            <p class="profile__location"><img class="profile__pin" src="img/pin.svg" alt="Иконка местоположения">Russia, Lobnya</p>
+            <p class="profile__description">Типо описание, очень длинное, очень прикольное и вообще Lorem IpsumТипо описание, очень длинное, очень прикольное и вообще Lorem Ipsum</p>
+          </div>
+        </section>
+
+        <section class="accounts">
+          <h2 class="accounts__title">Связанные аккаунты</h2>
+          <div class="accounts__list">
+          <div class="account ">
+            <div class="account__media">
+              <img class="account__avatar" src="img/avatar-account.png" alt="Аватар связанного аккаунта Cool Man">
+              <img class="account__icon account__icon--facebook" src="img/facebook.svg" alt="Иконка Facebook">
+            </div>
+            <div class="account__info">
+              <p class="account__name">Cool Man</p>
+              <a class="account__link" href="#">Профиль на FaceBook</a>
+            </div>
+            <p class="account__count">100K</p>
+          <img class="account__arrow" src="img/arrow-circle.svg" alt="Стрелка перехода к профилю">
+          </div>
+          <div class="account account--muted">
+            <div class="account__media">
+              <img class="account__avatar" src="img/avatar-account.png" alt="Аватар связанного аккаунта Cool Man">
+              <img class="account__icon account__icon--youtube" src="img/youtube.svg" alt="Иконка YouTube">
+            </div>
+            <div class="account__info">
+              <p class="account__name">Cool Man</p>
+              <a class="account__link" href="#">Профиль на Youtube</a>
+            </div>
+            <p class="account__count">50K</p>
+          </div>
+          <div class="account account--muted">
+            <div class="account__media">
+              <img class="account__avatar" src="img/avatar-account.png" alt="Аватар связанного аккаунта Cool Man">
+              <img class="account__icon account__icon--vk" src="img/vk.svg" alt="Иконка ВКонтакте">
+            </div>
+            <div class="account__info">
+              <p class="account__name">Cool Man</p>
+              <a class="account__link" href="#">Профиль в VK</a>
+            </div>
+            <p class="account__count">50K</p>
+          </div>
+          </div>
+        </section>
+
+        <section class="movie-section">
+          <header class="movie-section__header">
+            <h2 class="movie-section__title">Любимые фильмы пользователя</h2>
+            <a class="movie-section__all" href="#">Полный список</a>
+          </header>
+          <div class="movie-section__grid">
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-2.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-2.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-2.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="movie-section">
+          <header class="movie-section__header">
+            <h2 class="movie-section__title">Список “Просмотреть позже”</h2>
+            <a class="movie-section__all" href="#">Полный список</a>
+          </header>
+          <div class="movie-section__grid">
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-2.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          </div>
+        </section>
+        <section class="movie-section">
+          <header class="movie-section__header">
+            <h2 class="movie-section__title">Оценки пользователя</h2>
+            <a class="movie-section__all" href="#">Полный список</a>
+          </header>
+          <div class="movie-section__grid">
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <span class="movie-card__rating movie-card__rating--10">10</span>
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <span class="movie-card__rating movie-card__rating--9">9</span>
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <span class="movie-card__rating movie-card__rating--8">8</span>
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <span class="movie-card__rating movie-card__rating--7">7</span>
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <span class="movie-card__rating movie-card__rating--6">6</span>
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-2.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <span class="movie-card__rating movie-card__rating--5">5</span>
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-1.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <span class="movie-card__rating movie-card__rating--4">4</span>
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-2.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <span class="movie-card__rating movie-card__rating--3">3</span>
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-2.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <span class="movie-card__rating movie-card__rating--2">2</span>
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-2.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <span class="movie-card__rating movie-card__rating--1">1</span>
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          <article class="movie-card">
+            <div class="movie-card__media">
+              <img class="movie-card__poster" src="img/poster-2.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <img class="movie-card__rating-img" src="img/rating-empty.svg" alt="Без оценки">
+            </div>
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Сверхъестественное</h3>
+              <p class="movie-card__sub">Supernatural, 43 мин</p>
+              <div class="movie-card__meta">
+                <p>Страна: США, Режиссёр: Роберт Сингер</p>
+                <p>Жанры: фэнтези, ужасы, триллер</p>
+                <p>Годы производства: 2005-2020</p>
+              </div>
+            </div>
+          </article>
+          </div>
+        </section>
+      </div>
+
+      <aside class="account-page__side">
+        <h2 class="page-title">Треды пользователя</h2>
+        <div class="threads">
+          <article class="forum-card forum-card--wide forum-card--side">
+            <img class="forum-card__image" src="img/forum-thread.png" alt="Изображение треда: КиноВселенная “Майора Грома”" loading="lazy">
+            <div class="forum-card__body">
+              <h3 class="forum-card__title">КиноВселенная “Майора Грома”</h3>
+              <p class="forum-card__text">В данном треде, Вы сможете узнать намного больше про киновселенную от Bubble про великого майора полиции - Игоря Грома</p>
+              <a class="more-link forum-card__more" href="#"><span>Подробнее</span><img class="more-link__arrow" src="img/arrow.svg" alt="Стрелка ссылки «Подробнее»"></a>
+            </div>
+          </article>
+          <article class="forum-card forum-card--wide forum-card--side">
+            <img class="forum-card__image" src="img/forum-thread.png" alt="Изображение треда: КиноВселенная “Майора Грома”" loading="lazy">
+            <div class="forum-card__body">
+              <h3 class="forum-card__title">КиноВселенная “Майора Грома”</h3>
+              <p class="forum-card__text">В данном треде, Вы сможете узнать намного больше про киновселенную от Bubble про великого майора полиции - Игоря Грома</p>
+              <a class="more-link forum-card__more" href="#"><span>Подробнее</span><img class="more-link__arrow" src="img/arrow.svg" alt="Стрелка ссылки «Подробнее»"></a>
+            </div>
+          </article>
+          <article class="forum-card forum-card--wide forum-card--side">
+            <img class="forum-card__image" src="img/forum-thread.png" alt="Изображение треда: КиноВселенная “Майора Грома”" loading="lazy">
+            <div class="forum-card__body">
+              <h3 class="forum-card__title">КиноВселенная “Майора Грома”</h3>
+              <p class="forum-card__text">В данном треде, Вы сможете узнать намного больше про киновселенную от Bubble про великого майора полиции - Игоря Грома</p>
+              <a class="more-link forum-card__more" href="#"><span>Подробнее</span><img class="more-link__arrow" src="img/arrow.svg" alt="Стрелка ссылки «Подробнее»"></a>
+            </div>
+          </article>
+          <article class="forum-card forum-card--wide forum-card--side">
+            <img class="forum-card__image" src="img/forum-thread.png" alt="Изображение треда: КиноВселенная “Майора Грома”" loading="lazy">
+            <div class="forum-card__body">
+              <h3 class="forum-card__title">КиноВселенная “Майора Грома”</h3>
+              <p class="forum-card__text">В данном треде, Вы сможете узнать намного больше про киновселенную от Bubble про великого майора полиции - Игоря Грома</p>
+              <a class="more-link forum-card__more" href="#"><span>Подробнее</span><img class="more-link__arrow" src="img/arrow.svg" alt="Стрелка ссылки «Подробнее»"></a>
+            </div>
+          </article>
+          <article class="forum-card forum-card--wide forum-card--side">
+            <img class="forum-card__image" src="img/forum-thread.png" alt="Изображение треда: КиноВселенная “Майора Грома”" loading="lazy">
+            <div class="forum-card__body">
+              <h3 class="forum-card__title">КиноВселенная “Майора Грома”</h3>
+              <p class="forum-card__text">В данном треде, Вы сможете узнать намного больше про киновселенную от Bubble про великого майора полиции - Игоря Грома</p>
+              <a class="more-link forum-card__more" href="#"><span>Подробнее</span><img class="more-link__arrow" src="img/arrow.svg" alt="Стрелка ссылки «Подробнее»"></a>
+            </div>
+          </article>
+          <article class="forum-card forum-card--wide forum-card--side">
+            <img class="forum-card__image" src="img/forum-thread.png" alt="Изображение треда: КиноВселенная “Майора Грома”" loading="lazy">
+            <div class="forum-card__body">
+              <h3 class="forum-card__title">КиноВселенная “Майора Грома”</h3>
+              <p class="forum-card__text">В данном треде, Вы сможете узнать намного больше про киновселенную от Bubble про великого майора полиции - Игоря Грома</p>
+              <a class="more-link forum-card__more" href="#"><span>Подробнее</span><img class="more-link__arrow" src="img/arrow.svg" alt="Стрелка ссылки «Подробнее»"></a>
+            </div>
+          </article>
+          <article class="forum-card forum-card--wide forum-card--side">
+            <img class="forum-card__image" src="img/forum-thread.png" alt="Изображение треда: КиноВселенная “Майора Грома”" loading="lazy">
+            <div class="forum-card__body">
+              <h3 class="forum-card__title">КиноВселенная “Майора Грома”</h3>
+              <p class="forum-card__text">В данном треде, Вы сможете узнать намного больше про киновселенную от Bubble про великого майора полиции - Игоря Грома</p>
+              <a class="more-link forum-card__more" href="#"><span>Подробнее</span><img class="more-link__arrow" src="img/arrow.svg" alt="Стрелка ссылки «Подробнее»"></a>
+            </div>
+          </article>
+        </div>
+      </aside>
+    </main>
+
+    <section class="subscribe container">
+      <p class="subscribe__text">Подпишитесь на нашу рассылку прямо сейчас, всего за <br><span class="subscribe__price">9.99$/мес</span>, и будьте в курсе всех новостей, скидок на подписки и понижении цен на фильмы.</p>
+      <form class="subscribe__form" action="404.html" method="get">
+        <label class="visually-hidden" for="subscribe-email">Ваш email</label>
+        <input class="subscribe__input" id="subscribe-email" type="email" name="email" placeholder="Ваш email" autocomplete="email" required>
+        <button class="button button--pill" type="submit" formnovalidate>Подписаться</button>
+      </form>
+      <p class="subscribe__note">Нажимая на кнопку “Подписаться”, вы принимаете правила <a class="subscribe__link" href="#">пользовательского соглашения</a></p>
+    </section>
+
+    <footer class="footer container">
+      <a class="footer__logo" href="index.html" aria-label="Multi Cinema — на главную">
+        <img class="footer__logo-img" src="img/logo.png" alt="Multi Cinema" loading="lazy">
+      </a>
+      <nav class="nav footer__nav" aria-label="Меню в подвале">
+        <a class="nav__link" href="index.html#popular">Фильмы</a>
+        <a class="nav__link" href="index.html#forum">Треды</a>
+        <a class="nav__link" href="index.html#news">Новости</a>
+      </nav>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

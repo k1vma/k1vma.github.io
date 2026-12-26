@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2c2c54">
+  <meta name="description" content="Multi Cinema: где дешевле посмотреть фильм, обсудить киновселенную и узнать последние новости кино.">
+  <title>Multi Cinema — фильмы, сериалы, мультфильмы в одном месте</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div class="page">
+    <img class="page__decor page__decor--right" src="img/decor-right.svg" alt="Декоративная фиолетовая волна справа">
+    <img class="page__decor page__decor--left" src="img/decor-left.svg" alt="Декоративная фиолетовая волна слева">
+
+    <header class="header container" id="top">
+      <a class="header__logo" href="index.html" aria-label="Multi Cinema — на главную">
+        <img class="header__logo-img" src="img/logo.png" alt="Multi Cinema">
+      </a>
+      <nav class="nav header__nav" id="main-nav" aria-label="Основное меню">
+        <a class="nav__link" href="index.html#popular">Фильмы</a>
+        <a class="nav__link" href="index.html#forum">Треды</a>
+        <a class="nav__link" href="index.html#news">Новости</a>
+      </nav>
+      <div class="header__tools">
+        <a class="header__icon" href="#" aria-label="Поиск"><img class="header__icon-img" src="img/icon-search.svg" alt="Иконка поиска"></a>
+        <a class="header__icon" href="account.html" aria-label="Мой аккаунт"><img class="header__icon-img" src="img/icon-user.svg" alt="Иконка личного кабинета"></a>
+        <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+          <span class="header__burger-line"></span><span class="header__burger-line"></span><span class="header__burger-line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <h1 class="hero__title">Фильмы, сериалы,<br>мультфильмы в одном месте!</h1>
+        <p class="hero__text">
+          Всегда хотели узнать, где можно дешевле посмотреть то или иное произведение искусства? Просто обсудить какую-либо кинофраншизу? А может, просто посмотреть последние новости в сфере кино?<br>
+          Тогда данный сайт был сделан для вас!
+        </p>
+        <a class="button button--hero hero__button" href="#watch">Посмотреть каталог фильмов</a>
+      </section>
+
+      <section class="popular container" id="popular">
+        <h2 class="section-title popular__title">Самый популярный фильм на неделе</h2>
+        <article class="film-card film-card--wide popular__card">
+          <img class="film-card__poster" src="img/poster-wide.png" alt="Постер фильма: Сверхъестественное">
+          <a class="button button--wide film-card__button" href="404.html">Посмотреть</a>
+        </article>
+      </section>
+
+      <section class="watch container" id="watch">
+        <h2 class="section-title watch__title">Вы хотели посмотреть</h2>
+        <div class="watch__list">
+          <article class="film-card">
+            <img class="film-card__poster" src="img/poster.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <a class="button button--card film-card__button" href="404.html">Посмотреть</a>
+          </article>
+          <article class="film-card">
+            <img class="film-card__poster" src="img/poster.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <a class="button button--card film-card__button" href="404.html">Посмотреть</a>
+          </article>
+          <article class="film-card">
+            <img class="film-card__poster" src="img/poster.png" alt="Постер фильма: Сверхъестественное" loading="lazy">
+            <a class="button button--card film-card__button" href="404.html">Посмотреть</a>
+          </article>
+        </div>
+        <a class="text-link watch__all" href="#">Полный список</a>
+      </section>
+
+      <section class="news" id="news">
+        <img class="news__wave news__wave--top" src="img/wave-news-top.svg" alt="Волнообразная подложка над блоком новостей">
+        <div class="news__body">
+          <div class="news__inner container">
+            <div class="news__head">
+              <h2 class="section-title">Новости</h2>
+              <a class="text-link" href="#">Читать все</a>
+            </div>
+            <article class="feature-card news__feature">
+              <img class="feature-card__image" src="img/news-large.png" alt="Иллюстрация новости: The CW заказал пилотные серии «Рыцарей Готэма» и спин-оффа о родителях Винчестеров" loading="lazy">
+              <span class="feature-card__overlay"></span>
+              <h3 class="feature-card__title">The CW заказал пилотные серии «Рыцарей Готэма» и спин-оффа о родителях Винчестеров</h3>
+            </article>
+            <div class="news__list">
+        <article class="news-item">
+          <img class="news-item__image" src="img/news-small.png" alt="Иллюстрация новости: Дисней выпустит первый хоррор" loading="lazy">
+          <div class="news-item__content">
+            <h3 class="news-item__title">Дисней выпустит первый хоррор</h3>
+            <p class="news-item__text">Равным образом рамки и место обучения кадров обеспечивает широкому кругу (специалистов) участие в формировании дальнейших направлений развития...</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-item__content">
+            <h3 class="news-item__title">Дисней выпустит первый хоррор</h3>
+            <p class="news-item__text">Равным образом рамки и место обучения кадров обеспечивает широкому кругу (специалистов) участие в формировании дальнейших направлений развития...</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img class="news-item__image" src="img/news-small.png" alt="Иллюстрация новости: Дисней выпустит первый хоррор" loading="lazy">
+          <div class="news-item__content">
+            <h3 class="news-item__title">Дисней выпустит первый хоррор</h3>
+            <p class="news-item__text">Равным образом рамки и место обучения кадров обеспечивает широкому кругу (специалистов) участие в формировании дальнейших направлений развития...</p>
+          </div>
+        </article>
+            </div>
+          </div>
+        </div>
+        <img class="news__wave news__wave--bottom" src="img/wave-news-bottom.svg" alt="Волнообразная подложка под блоком новостей">
+      </section>
+
+      <section class="forum" id="forum">
+        <img class="forum__wave" src="img/wave-forum.svg" alt="Волнообразная подложка над блоком форума">
+        <div class="forum__body">
+          <div class="container">
+            <div class="forum__head">
+              <h2 class="section-title">Форум</h2>
+              <a class="text-link text-link--large" href="#">Все треды</a>
+            </div>
+            <div class="forum__rows">
+              <div class="forum__row forum__row--a">
+          <article class="forum-card forum-card--wide">
+            <img class="forum-card__image" src="img/forum-thread.png" alt="Изображение треда: КиноВселенная “Майора Грома”" loading="lazy">
+            <div class="forum-card__body">
+              <h3 class="forum-card__title">КиноВселенная “Майора Грома”</h3>
+              <p class="forum-card__text">В данном треде, Вы сможете узнать намного больше про киновселенную от Bubble про великого майора полиции - Игоря Грома</p>
+              <a class="more-link forum-card__more" href="#"><span>Подробнее</span><img class="more-link__arrow" src="img/arrow.svg" alt="Стрелка ссылки «Подробнее»"></a>
+            </div>
+          </article>
+          <article class="forum-card forum-card--compact">
+            <div class="forum-card__body">
+              <h3 class="forum-card__title">Каким будет новый фильм от марвел?</h3>
+              <p class="forum-card__text">Скоро на экраны выходит новый фильм от Sony Marvel, хотелось бы порассуждать, а каким он будет? Если у вас есть какие-либо заметки, милости прошу к нашему шалашу...</p>
+              <a class="more-link forum-card__more" href="#"><span>Подробнее</span><img class="more-link__arrow" src="img/arrow.svg" alt="Стрелка ссылки «Подробнее»"></a>
+            </div>
+          </article>
+              </div>
+              <div class="forum__row forum__row--b">
+          <article class="forum-card forum-card--compact">
+            <div class="forum-card__body">
+              <h3 class="forum-card__title">Каким будет новый фильм от марвел?</h3>
+              <p class="forum-card__text">Скоро на экраны выходит новый фильм от Sony Marvel, хотелось бы порассуждать, а каким он будет? Если у вас есть какие-либо заметки, милости прошу к нашему шалашу...</p>
+              <a class="more-link forum-card__more" href="#"><span>Подробнее</span><img class="more-link__arrow" src="img/arrow.svg" alt="Стрелка ссылки «Подробнее»"></a>
+            </div>
+          </article>
+          <article class="forum-card forum-card--wide">
+            <img class="forum-card__image" src="img/forum-thread.png" alt="Изображение треда: КиноВселенная “Майора Грома”" loading="lazy">
+            <div class="forum-card__body">
+              <h3 class="forum-card__title">КиноВселенная “Майора Грома”</h3>
+              <p class="forum-card__text">В данном треде, Вы сможете узнать намного больше про киновселенную от Bubble про великого майора полиции - Игоря Грома</p>
+              <a class="more-link forum-card__more" href="#"><span>Подробнее</span><img class="more-link__arrow" src="img/arrow.svg" alt="Стрелка ссылки «Подробнее»"></a>
+            </div>
+          </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <section class="subscribe container">
+      <p class="subscribe__text">Подпишитесь на нашу рассылку прямо сейчас, всего за <br><span class="subscribe__price">9.99$/мес</span>, и будьте в курсе всех новостей, скидок на подписки и понижении цен на фильмы.</p>
+      <form class="subscribe__form" action="404.html" method="get">
+        <label class="visually-hidden" for="subscribe-email">Ваш email</label>
+        <input class="subscribe__input" id="subscribe-email" type="email" name="email" placeholder="Ваш email" autocomplete="email" required>
+        <button class="button button--pill" type="submit" formnovalidate>Подписаться</button>
+      </form>
+      <p class="subscribe__note">Нажимая на кнопку “Подписаться”, вы принимаете правила <a class="subscribe__link" href="#">пользовательского соглашения</a></p>
+    </section>
+    </main>
+
+    <footer class="footer container">
+      <a class="footer__logo" href="index.html" aria-label="Multi Cinema — на главную">
+        <img class="footer__logo-img" src="img/logo.png" alt="Multi Cinema" loading="lazy">
+      </a>
+      <nav class="nav footer__nav" aria-label="Меню в подвале">
+        <a class="nav__link" href="index.html#popular">Фильмы</a>
+        <a class="nav__link" href="index.html#forum">Треды</a>
+        <a class="nav__link" href="index.html#news">Новости</a>
+      </nav>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
